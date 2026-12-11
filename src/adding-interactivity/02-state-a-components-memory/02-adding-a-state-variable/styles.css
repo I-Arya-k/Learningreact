@@ -1,0 +1,13 @@
+/* Scoped to .ex-a02-02-adding-a-state-variable (see Example.tsx) so it cannot leak into other examples. */
+.ex-a02-02-adding-a-state-variable h2 { margin-top: 10px; margin-bottom: 0; }
+.ex-a02-02-adding-a-state-variable h3 {
+ margin-top: 5px;
+ font-weight: normal;
+ font-size: 100%;
+}
+.ex-a02-02-adding-a-state-variable img { width: 120px; height: 120px; }
+.ex-a02-02-adding-a-state-variable button {
+  display: block;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}

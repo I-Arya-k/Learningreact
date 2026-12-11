@@ -1,0 +1,2 @@
+/* Scoped to .ex-a02-challenge-2-fix-stuck-form-inputs (see Example.tsx) so it cannot leak into other examples. */
+.ex-a02-challenge-2-fix-stuck-form-inputs h1 { margin-top: 10px; }

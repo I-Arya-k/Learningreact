@@ -1,0 +1,2 @@
+/* Scoped to .ex-a06-01-treat-state-as-read-only (see Example.tsx) so it cannot leak into other examples. */
+.ex-a06-01-treat-state-as-read-only { margin: 0; padding: 0; height: 250px; }

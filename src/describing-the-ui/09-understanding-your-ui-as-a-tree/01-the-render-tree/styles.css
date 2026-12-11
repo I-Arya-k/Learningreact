@@ -1,0 +1,14 @@
+/* Scoped to .ex-d09-01-the-render-tree (see Example.tsx) so it cannot leak into other examples. */
+.ex-d09-01-the-render-tree .fancy {
+  font-family: 'Georgia';
+}
+.ex-d09-01-the-render-tree .title {
+  color: #007AA3;
+  text-decoration: underline;
+}
+.ex-d09-01-the-render-tree .cursive {
+  font-style: italic;
+}
+.ex-d09-01-the-render-tree .small {
+  font-size: 10px;
+}

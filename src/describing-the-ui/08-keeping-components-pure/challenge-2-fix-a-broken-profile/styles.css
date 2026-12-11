@@ -1,0 +1,10 @@
+/* Scoped to .ex-d08-challenge-2-fix-a-broken-profile (see Example.tsx) so it cannot leak into other examples. */
+.ex-d08-challenge-2-fix-a-broken-profile .avatar { margin: 5px; border-radius: 50%; }
+.ex-d08-challenge-2-fix-a-broken-profile .panel {
+  border: 1px solid #aaa;
+  border-radius: 6px;
+  margin-top: 20px;
+  padding: 10px;
+  width: 200px;
+}
+.ex-d08-challenge-2-fix-a-broken-profile h1 { margin: 5px; font-size: 18px; }

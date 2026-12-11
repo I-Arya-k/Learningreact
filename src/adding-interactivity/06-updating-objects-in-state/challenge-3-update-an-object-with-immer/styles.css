@@ -1,0 +1,3 @@
+/* Scoped to .ex-a06-challenge-3-update-an-object-with-immer (see Example.tsx) so it cannot leak into other examples. */
+.ex-a06-challenge-3-update-an-object-with-immer { height: 280px; }
+.ex-a06-challenge-3-update-an-object-with-immer select { margin-bottom: 10px; }

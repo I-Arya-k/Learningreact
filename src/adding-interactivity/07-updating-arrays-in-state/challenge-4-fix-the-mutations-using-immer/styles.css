@@ -1,0 +1,5 @@
+/* Scoped to .ex-a07-challenge-4-fix-the-mutations-using-immer (see Example.tsx) so it cannot leak into other examples. */
+.ex-a07-challenge-4-fix-the-mutations-using-immer button { margin: 5px; }
+.ex-a07-challenge-4-fix-the-mutations-using-immer li { list-style-type: none; }
+.ex-a07-challenge-4-fix-the-mutations-using-immer ul,
+.ex-a07-challenge-4-fix-the-mutations-using-immer li { margin: 0; padding: 0; }

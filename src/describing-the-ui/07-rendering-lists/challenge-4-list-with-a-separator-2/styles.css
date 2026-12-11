@@ -1,0 +1,13 @@
+/* Scoped to .ex-d07-challenge-4-list-with-a-separator-2 (see Example.tsx) so it cannot leak into other examples. */
+.ex-d07-challenge-4-list-with-a-separator-2 {
+  text-align: center;
+}
+.ex-d07-challenge-4-list-with-a-separator-2 p {
+  font-family: Georgia, serif;
+  font-size: 20px;
+  font-style: italic;
+}
+.ex-d07-challenge-4-list-with-a-separator-2 hr {
+  margin: 0 120px 0 120px;
+  border: 1px dashed #45c3d8;
+}

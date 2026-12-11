@@ -1,0 +1,2 @@
+/* Scoped to .ex-d05-challenge-2-adjust-the-image-size-based-on-a-prop-2 (see Example.tsx) so it cannot leak into other examples. */
+.ex-d05-challenge-2-adjust-the-image-size-based-on-a-prop-2 .avatar { margin: 20px; border-radius: 50%; }

@@ -1,0 +1,3 @@
+/* Scoped to .ex-d05-01-familiar-props (see Example.tsx) so it cannot leak into other examples. */
+.ex-d05-01-familiar-props { min-height: 120px; }
+.ex-d05-01-familiar-props .avatar { margin: 20px; border-radius: 50%; }

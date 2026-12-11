@@ -1,0 +1,4 @@
+/* Scoped to .ex-d04-challenge-1-fix-the-mistake (see Example.tsx) so it cannot leak into other examples. */
+.ex-d04-challenge-1-fix-the-mistake { padding: 0; margin: 0 }
+.ex-d04-challenge-1-fix-the-mistake > div > div { padding: 20px; }
+.ex-d04-challenge-1-fix-the-mistake .avatar { border-radius: 50%; height: 90px; }

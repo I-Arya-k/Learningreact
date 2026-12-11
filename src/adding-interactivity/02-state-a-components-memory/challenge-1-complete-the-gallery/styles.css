@@ -1,0 +1,14 @@
+/* Scoped to .ex-a02-challenge-1-complete-the-gallery (see Example.tsx) so it cannot leak into other examples. */
+.ex-a02-challenge-1-complete-the-gallery button { display: block; margin-bottom: 10px; }
+.ex-a02-challenge-1-complete-the-gallery .Page > * {
+  float: left;
+  width: 50%;
+  padding: 10px;
+}
+.ex-a02-challenge-1-complete-the-gallery h2 { margin-top: 10px; margin-bottom: 0; }
+.ex-a02-challenge-1-complete-the-gallery h3 {
+  margin-top: 5px;
+  font-weight: normal;
+  font-size: 100%;
+}
+.ex-a02-challenge-1-complete-the-gallery img { width: 120px; height: 120px; }

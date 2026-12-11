@@ -1,0 +1,2 @@
+/* Scoped to .ex-d01-challenge-3-spot-the-mistake (see Example.tsx) so it cannot leak into other examples. */
+.ex-d01-challenge-3-spot-the-mistake img { margin: 0 10px 10px 0; }

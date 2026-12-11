@@ -1,0 +1,2 @@
+/* Scoped to .ex-d01-02-using-a-component (see Example.tsx) so it cannot leak into other examples. */
+.ex-d01-02-using-a-component img { margin: 0 10px 10px 0; height: 90px; }

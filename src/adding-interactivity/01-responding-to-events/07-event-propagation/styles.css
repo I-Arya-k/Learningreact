@@ -1,0 +1,6 @@
+/* Scoped to .ex-a01-07-event-propagation (see Example.tsx) so it cannot leak into other examples. */
+.ex-a01-07-event-propagation .Toolbar {
+  background: #aaa;
+  padding: 5px;
+}
+.ex-a01-07-event-propagation button { margin: 5px; }

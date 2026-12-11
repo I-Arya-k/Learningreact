@@ -1,0 +1,19 @@
+/* Scoped to .ex-a02-05-state-is-isolated-and-private (see Example.tsx) so it cannot leak into other examples. */
+.ex-a02-05-state-is-isolated-and-private button { display: block; margin-bottom: 10px; }
+.ex-a02-05-state-is-isolated-and-private .Page > * {
+  float: left;
+  width: 50%;
+  padding: 10px;
+}
+.ex-a02-05-state-is-isolated-and-private h2 { margin-top: 10px; margin-bottom: 0; }
+.ex-a02-05-state-is-isolated-and-private h3 {
+  margin-top: 5px;
+  font-weight: normal;
+  font-size: 100%;
+}
+.ex-a02-05-state-is-isolated-and-private img { width: 120px; height: 120px; }
+.ex-a02-05-state-is-isolated-and-private button {
+  display: block;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}

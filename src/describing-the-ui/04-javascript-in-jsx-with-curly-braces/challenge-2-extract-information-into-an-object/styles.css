@@ -1,0 +1,4 @@
+/* Scoped to .ex-d04-challenge-2-extract-information-into-an-object (see Example.tsx) so it cannot leak into other examples. */
+.ex-d04-challenge-2-extract-information-into-an-object { padding: 0; margin: 0 }
+.ex-d04-challenge-2-extract-information-into-an-object > div > div { padding: 20px; }
+.ex-d04-challenge-2-extract-information-into-an-object .avatar { border-radius: 50%; height: 90px; }

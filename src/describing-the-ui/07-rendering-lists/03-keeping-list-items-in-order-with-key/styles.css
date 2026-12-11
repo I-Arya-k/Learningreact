@@ -1,0 +1,10 @@
+/* Scoped to .ex-d07-03-keeping-list-items-in-order-with-key (see Example.tsx) so it cannot leak into other examples. */
+.ex-d07-03-keeping-list-items-in-order-with-key ul { list-style-type: none; padding: 0px 10px; }
+.ex-d07-03-keeping-list-items-in-order-with-key li {
+  margin-bottom: 10px;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 20px;
+  align-items: center;
+}
+.ex-d07-03-keeping-list-items-in-order-with-key img { width: 100px; height: 100px; border-radius: 50%; }

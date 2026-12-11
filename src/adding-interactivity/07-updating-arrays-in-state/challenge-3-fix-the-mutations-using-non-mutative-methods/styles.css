@@ -1,0 +1,5 @@
+/* Scoped to .ex-a07-challenge-3-fix-the-mutations-using-non-mutative-methods (see Example.tsx) so it cannot leak into other examples. */
+.ex-a07-challenge-3-fix-the-mutations-using-non-mutative-methods button { margin: 5px; }
+.ex-a07-challenge-3-fix-the-mutations-using-non-mutative-methods li { list-style-type: none; }
+.ex-a07-challenge-3-fix-the-mutations-using-non-mutative-methods ul,
+.ex-a07-challenge-3-fix-the-mutations-using-non-mutative-methods li { margin: 0; padding: 0; }

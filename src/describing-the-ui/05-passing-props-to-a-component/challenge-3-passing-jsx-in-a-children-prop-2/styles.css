@@ -1,0 +1,21 @@
+/* Scoped to .ex-d05-challenge-3-passing-jsx-in-a-children-prop-2 (see Example.tsx) so it cannot leak into other examples. */
+.ex-d05-challenge-3-passing-jsx-in-a-children-prop-2 .card {
+  width: fit-content;
+  margin: 20px;
+  padding: 20px;
+  border: 1px solid #aaa;
+  border-radius: 20px;
+  background: #fff;
+}
+.ex-d05-challenge-3-passing-jsx-in-a-children-prop-2 .card-content {
+  text-align: center;
+}
+.ex-d05-challenge-3-passing-jsx-in-a-children-prop-2 .avatar {
+  margin: 10px;
+  border-radius: 50%;
+}
+.ex-d05-challenge-3-passing-jsx-in-a-children-prop-2 h1 {
+  margin: 5px;
+  padding: 0;
+  font-size: 24px;
+}

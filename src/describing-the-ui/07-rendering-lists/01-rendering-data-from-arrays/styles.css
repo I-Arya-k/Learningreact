@@ -1,0 +1,2 @@
+/* Scoped to .ex-d07-01-rendering-data-from-arrays (see Example.tsx) so it cannot leak into other examples. */
+.ex-d07-01-rendering-data-from-arrays li { margin-bottom: 10px; }

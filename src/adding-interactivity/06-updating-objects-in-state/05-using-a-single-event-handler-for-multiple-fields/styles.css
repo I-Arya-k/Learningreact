@@ -1,0 +1,3 @@
+/* Scoped to .ex-a06-05-using-a-single-event-handler-for-multiple-fields (see Example.tsx) so it cannot leak into other examples. */
+.ex-a06-05-using-a-single-event-handler-for-multiple-fields label { display: block; }
+.ex-a06-05-using-a-single-event-handler-for-multiple-fields input { margin-left: 5px; margin-bottom: 5px; }

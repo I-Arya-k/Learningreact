@@ -1,0 +1,2 @@
+/* Scoped to .ex-d02-03-exporting-and-importing-multiple-components-from-the-same-file (see Example.tsx) so it cannot leak into other examples. */
+.ex-d02-03-exporting-and-importing-multiple-components-from-the-same-file img { margin: 0 10px 10px 0; height: 90px; }

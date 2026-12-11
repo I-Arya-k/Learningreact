@@ -1,0 +1,13 @@
+/* Scoped to .ex-d05-challenge-1-extract-a-component (see Example.tsx) so it cannot leak into other examples. */
+.ex-d05-challenge-1-extract-a-component .avatar { margin: 5px; border-radius: 50%; min-height: 70px; }
+.ex-d05-challenge-1-extract-a-component .profile {
+  border: 1px solid #aaa;
+  border-radius: 6px;
+  margin-top: 20px;
+  padding: 10px;
+}
+.ex-d05-challenge-1-extract-a-component h1,
+.ex-d05-challenge-1-extract-a-component h2 { margin: 5px; }
+.ex-d05-challenge-1-extract-a-component h1 { margin-bottom: 10px; }
+.ex-d05-challenge-1-extract-a-component ul { padding: 0px 10px 0px 20px; }
+.ex-d05-challenge-1-extract-a-component li { margin: 5px; }

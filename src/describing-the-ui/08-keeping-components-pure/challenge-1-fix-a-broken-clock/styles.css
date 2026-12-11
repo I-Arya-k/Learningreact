@@ -1,0 +1,13 @@
+/* Scoped to .ex-d08-challenge-1-fix-a-broken-clock (see Example.tsx) so it cannot leak into other examples. */
+.ex-d08-challenge-1-fix-a-broken-clock > * {
+  width: 100%;
+  height: 100%;
+}
+.ex-d08-challenge-1-fix-a-broken-clock .day {
+  background: #fff;
+  color: #222;
+}
+.ex-d08-challenge-1-fix-a-broken-clock .night {
+  background: #222;
+  color: #fff;
+}

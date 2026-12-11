@@ -1,0 +1,4 @@
+/* Scoped to .ex-d04-06-more-fun-with-javascript-objects-and-curly-braces (see Example.tsx) so it cannot leak into other examples. */
+.ex-d04-06-more-fun-with-javascript-objects-and-curly-braces { padding: 0; margin: 0 }
+.ex-d04-06-more-fun-with-javascript-objects-and-curly-braces > div > div { padding: 20px; }
+.ex-d04-06-more-fun-with-javascript-objects-and-curly-braces .avatar { border-radius: 50%; height: 90px; }

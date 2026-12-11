@@ -1,0 +1,2 @@
+/* Scoped to .ex-a01-09-preventing-default-behavior (see Example.tsx) so it cannot leak into other examples. */
+.ex-a01-09-preventing-default-behavior button { margin-left: 5px; }

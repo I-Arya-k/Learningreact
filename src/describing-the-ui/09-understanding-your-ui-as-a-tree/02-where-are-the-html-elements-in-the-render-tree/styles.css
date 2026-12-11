@@ -1,0 +1,19 @@
+/* Scoped to .ex-d09-02-where-are-the-html-elements-in-the-render-tree (see Example.tsx) so it cannot leak into other examples. */
+.ex-d09-02-where-are-the-html-elements-in-the-render-tree .fancy {
+  font-family: 'Georgia';
+}
+.ex-d09-02-where-are-the-html-elements-in-the-render-tree .title {
+  color: #007AA3;
+  text-decoration: underline;
+}
+.ex-d09-02-where-are-the-html-elements-in-the-render-tree .cursive {
+  font-style: italic;
+}
+.ex-d09-02-where-are-the-html-elements-in-the-render-tree .small {
+  font-size: 10px;
+}
+.ex-d09-02-where-are-the-html-elements-in-the-render-tree .colorbox {
+  height: 100px;
+  width: 100px;
+  margin: 8px;
+}

@@ -1,0 +1,3 @@
+/* Scoped to .ex-a04-03-state-over-time (see Example.tsx) so it cannot leak into other examples. */
+.ex-a04-03-state-over-time button { display: inline-block; margin: 10px; font-size: 20px; }
+.ex-a04-03-state-over-time h1 { display: inline-block; margin: 10px; width: 30px; text-align: center; }

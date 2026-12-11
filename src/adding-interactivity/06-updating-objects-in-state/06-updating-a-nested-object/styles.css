@@ -1,0 +1,4 @@
+/* Scoped to .ex-a06-06-updating-a-nested-object (see Example.tsx) so it cannot leak into other examples. */
+.ex-a06-06-updating-a-nested-object label { display: block; }
+.ex-a06-06-updating-a-nested-object input { margin-left: 5px; margin-bottom: 5px; }
+.ex-a06-06-updating-a-nested-object img { width: 200px; height: 200px; }

@@ -1,0 +1,15 @@
+/* Scoped to .ex-d05-03-passing-jsx-as-children (see Example.tsx) so it cannot leak into other examples. */
+.ex-d05-03-passing-jsx-as-children .card {
+  width: fit-content;
+  margin: 5px;
+  padding: 5px;
+  font-size: 20px;
+  text-align: center;
+  border: 1px solid #aaa;
+  border-radius: 20px;
+  background: #fff;
+}
+.ex-d05-03-passing-jsx-as-children .avatar {
+  margin: 20px;
+  border-radius: 50%;
+}

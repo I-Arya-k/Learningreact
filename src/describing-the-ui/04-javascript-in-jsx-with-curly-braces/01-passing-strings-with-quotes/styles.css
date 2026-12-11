@@ -1,0 +1,2 @@
+/* Scoped to .ex-d04-01-passing-strings-with-quotes (see Example.tsx) so it cannot leak into other examples. */
+.ex-d04-01-passing-strings-with-quotes .avatar { border-radius: 50%; height: 90px; }

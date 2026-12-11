@@ -1,0 +1,3 @@
+/* Scoped to .ex-a05-02-updating-the-same-state-multiple-times-before-the-next-render (see Example.tsx) so it cannot leak into other examples. */
+.ex-a05-02-updating-the-same-state-multiple-times-before-the-next-render button { display: inline-block; margin: 10px; font-size: 20px; }
+.ex-a05-02-updating-the-same-state-multiple-times-before-the-next-render h1 { display: inline-block; margin: 10px; width: 30px; text-align: center; }
